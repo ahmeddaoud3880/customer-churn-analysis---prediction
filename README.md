@@ -3,7 +3,7 @@
 ## 📌 Project Overview
 Customer churn is one of the most critical challenges for subscription-based businesses. This project analyzes customer behavior data to identify patterns that contribute to churn and builds machine learning models to predict customers at risk of leaving.
 
-The goal is to help organizations improve customer retention strategies and reduce revenue loss.
+The goal is to help organizations improve customer retention strategies and reduce revenue loss based on the historical data of the customer.
 
 ---
 
